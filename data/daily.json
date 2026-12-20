@@ -1939,57 +1939,57 @@
  },
  "2026-12-20": {
   "app": {
-   "operational": 5,
+   "operational": 6,
    "degraded": 0,
    "down": 0
   },
   "signIn": {
-   "operational": 5,
+   "operational": 6,
    "degraded": 0,
    "down": 0
   },
   "integrationsSync.salesforce": {
-   "operational": 5,
+   "operational": 6,
    "degraded": 0,
    "down": 0
   },
   "integrationsSync.hubspot": {
-   "operational": 5,
+   "operational": 6,
    "degraded": 0,
    "down": 0
   },
   "integrationsSync.zendesk": {
-   "operational": 5,
+   "operational": 6,
    "degraded": 0,
    "down": 0
   },
   "integrationsSync.gong": {
-   "operational": 5,
+   "operational": 6,
    "degraded": 0,
    "down": 0
   },
   "integrationsSync.jira": {
-   "operational": 5,
+   "operational": 6,
    "degraded": 0,
    "down": 0
   },
   "mailCollection": {
-   "operational": 5,
+   "operational": 6,
    "degraded": 0,
    "down": 0
   },
   "emailSending": {
-   "operational": 5,
+   "operational": 6,
    "degraded": 0,
    "down": 0
   },
   "eventsApi": {
-   "operational": 5,
+   "operational": 6,
    "degraded": 0,
    "down": 0
   },
   "publicApi": {
-   "operational": 5,
+   "operational": 6,
    "degraded": 0,
    "down": 0
   }
